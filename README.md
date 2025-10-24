@@ -37,13 +37,9 @@ To-Do-Website/
 
 Clone this repository:
 
-git clone https://github.com/your-username/todo-website.git
-
-
 Navigate to the project folder:
 
 cd todo-website
-
 
 Open the project:
 
